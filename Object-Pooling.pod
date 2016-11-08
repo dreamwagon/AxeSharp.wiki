@@ -3,9 +3,11 @@ Object Pooling example
 using com.dreamwagon.axe;
 
 //Declare your object pool
+
 public Pool<MyObject> myObjectPool = new Pool<MyObject>(new MyObject[128], CreateMyObject);
 
 //Factory method to instantiate object. Will be called only to initialize objects in the pool.
+
 public static MyObject CreateMyObject()
 {
    return new MyObject();
